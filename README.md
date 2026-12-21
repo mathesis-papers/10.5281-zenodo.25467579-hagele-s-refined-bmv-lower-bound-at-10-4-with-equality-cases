@@ -5,13 +5,15 @@
 We prove the (10,4) case of Hägele's product comparison (arXiv:2611.00129v1, §1, p. 2, (E_n,m)) for positive semidefinite complex matrices of every finite size by extracting a square from a cyclic Gram identity. The mean trace of the 1001 words dominates Tr((A^(5/2) B)^4), with equality exactly when A and B commute. The same criterion holds for the reversed product comparison and for both exponential bounds.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25467580](https://doi.org/10.5281/zenodo.25467580)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25467579](https://doi.org/10.5281/zenodo.25467579)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hagele-2026-refined-bmv-104-all-dimensions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hagele-2026-refined-bmv-104-all-dimensions?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Hägele's refined BMV lower bound at (10,4) with equality cases. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hagele-2026-refined-bmv-104-all-dimensions?version=2
+Haobo Ma, Wenlin Zhang (2026). Hägele's refined BMV lower bound at (10,4) with equality cases. Mathesis, version 2. https://doi.org/10.5281/zenodo.25467580
 
 ## Statement progress
 

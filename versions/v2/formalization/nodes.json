@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hagele-2026-refined-bmv-104-all-dimensions:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": null,
+      "lineage": "collected:hagele-2026-refined-bmv-104-all-dimensions:s1",
+      "macros": {
+        "\\hs": "\\mathrm{HS}",
+        "\\leanfile": "https://raw.githubusercontent.com/the-omega-institute/trureturing/643e5abafed3947b015a13b13d15bacde1572119/D5/S3/Quantum/Analysis/RefinedBMV/TenFour.lean",
+        "\\re": "\\operatorname{Re}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hagele-2026-refined-bmv-104-all-dimensions",
+      "scope": "in_scope",
+      "statement": "Let $A,B\\in M_d(\\mathbb C)$ be positive semidefinite, $d\\ge1$. Put\n$V=(A^3BA^2B)^2$ and $D=A^2B^2A^3-A^2BABA^2$. Then\n\\begin{equation}\n \\mathcal A_{10,4}(A,B)\\ \\ge\\ \\tr V+\\frac{2}{1001}\\|D\\|_{\\hs}^2,\n \\qquad \\tr V\\ \\ge\\ \\tr((A^{5/2}B)^4),\n\\end{equation}\nwhere $\\|X\\|_{\\hs}^2=\\tr(X^*X)$ and powers use spectral calculus.\nEquality of the mean with either $\\tr V$ or $\\tr((A^{5/2}B)^4)$\nholds exactly when $AB=BA$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hägele's refined BMV lower bound at (10,4) with equality cases",
+      "toolchain": null,
+      "version": 2,
+      "work": "hagele-2026-refined-bmv-104-all-dimensions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hagele-2026-refined-bmv-104-all-dimensions:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:hagele-2026-refined-bmv-104-all-dimensions:s2",
+      "macros": {
+        "\\hs": "\\mathrm{HS}",
+        "\\leanfile": "https://raw.githubusercontent.com/the-omega-institute/trureturing/643e5abafed3947b015a13b13d15bacde1572119/D5/S3/Quantum/Analysis/RefinedBMV/TenFour.lean",
+        "\\re": "\\operatorname{Re}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hagele-2026-refined-bmv-104-all-dimensions",
+      "scope": "in_scope",
+      "statement": "Under the hypotheses of Theorem~\\ref{thm:main},\n\\[\n \\mathcal A_{4,10}(B,A)=\\mathcal A_{10,4}(A,B)\n \\ge\\tr((A^{5/2}B)^4)\\ge\\tr((B^{2/5}A)^{10}).\n\\]\nFor Hermitian $H,K$ of the same size,\n\\[\n \\mathcal A_{4,10}(e^K,e^H)=\\mathcal A_{10,4}(e^H,e^K)\n \\ge\\tr(e^{10H+4K}).\n\\]\nIn each line the mean equals the last trace exactly for commuting inputs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hägele's refined BMV lower bound at (10,4) with equality cases",
+      "toolchain": null,
+      "version": 2,
+      "work": "hagele-2026-refined-bmv-104-all-dimensions"
+    }
+  ]
+}

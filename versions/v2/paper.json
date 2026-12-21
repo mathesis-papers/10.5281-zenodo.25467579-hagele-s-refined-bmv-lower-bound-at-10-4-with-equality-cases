@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75534,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "94d66b63ab0b791392a7fcee4d0fc3f947059d3ef1a95b515d1867bc1c63b2d9",
+      "sha256": "94d66b63ab0b791392a7fcee4d0fc3f947059d3ef1a95b515d1867bc1c63b2d9"
+    },
+    "source": {
+      "bytes": 12196,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "ec02dc24fc4ec1edc12d698ff3c9f92d0e3af3e0ba78c799bbb6ab71d1238437",
+      "sha256": "ec02dc24fc4ec1edc12d698ff3c9f92d0e3af3e0ba78c799bbb6ab71d1238437"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove the (10,4) case of Hägele's product comparison (arXiv:2611.00129v1, §1, p. 2, (E_n,m)) for positive semidefinite complex matrices of every finite size by extracting a square from a cyclic Gram identity. The mean trace of the 1001 words dominates Tr((A^(5/2) B)^4), with equality exactly when A and B commute. The same criterion holds for the reversed product comparison and for both exponential bounds.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75534,
+      "sha256": "94d66b63ab0b791392a7fcee4d0fc3f947059d3ef1a95b515d1867bc1c63b2d9",
+      "url": "/api/v1/collected-papers/hagele-2026-refined-bmv-104-all-dimensions/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T01:02:45.734817321Z",
+    "record": "hagele-2026-refined-bmv-104-all-dimensions",
+    "repository_name": "10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases",
+    "source": {
+      "bytes": 12196,
+      "sha256": "ec02dc24fc4ec1edc12d698ff3c9f92d0e3af3e0ba78c799bbb6ab71d1238437",
+      "url": "/api/v1/collected-papers/hagele-2026-refined-bmv-104-all-dimensions/files/source?version=2"
+    },
+    "title": "Hägele's refined BMV lower bound at (10,4) with equality cases",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T01:02:45.734817321Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hagele-2026-refined-bmv-104-all-dimensions"
+  }
+}

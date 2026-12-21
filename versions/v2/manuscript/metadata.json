@@ -1,0 +1,23 @@
+{
+  "id": "hagele-2026-refined-bmv-104-all-dimensions",
+  "revision": 2,
+  "problem_ids": [
+    "hagele-2026-refined-bmv-104-all-dimensions"
+  ],
+  "topic": "Hägele's refined BMV product lower bound at bidegree (10,4)",
+  "title": "Hägele's refined BMV lower bound at (10,4) with equality cases",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove the (10,4) case of Hägele's product comparison (arXiv:2611.00129v1, §1, p. 2, (E_n,m)) for positive semidefinite complex matrices of every finite size by extracting a square from a cyclic Gram identity. The mean trace of the 1001 words dominates Tr((A^(5/2) B)^4), with equality exactly when A and B commute. The same criterion holds for the reversed product comparison and for both exponential bounds.",
+  "summary": "RefinedBMV.product_bound104 proves the product comparison at (10,4). Exact rational elimination isolates a squared Hilbert–Schmidt norm in the Gram identity. Its vanishing forces commutation even for singular matrices. Trace monotonicity gives the comparison at (4,10).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/643e5abafed3947b015a13b13d15bacde1572119/D5/S3/Quantum/Analysis/RefinedBMV/TenFour.lean"
+}

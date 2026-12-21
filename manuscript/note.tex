@@ -1,0 +1,243 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={H\"agele's refined BMV lower bound at (10,4) with equality cases},
+  pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Matrix trace inequalities; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\hs}{\mathrm{HS}}
+\newcommand{\leanfile}{https://raw.githubusercontent.com/the-omega-institute/trureturing/643e5abafed3947b015a13b13d15bacde1572119/D5/S3/Quantum/Analysis/RefinedBMV/TenFour.lean}
+
+\title{H\"agele's refined BMV lower bound at \texorpdfstring{$(10,4)$}{(10,4)}\\with equality cases}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+  \and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove the $(10,4)$ case of H\"agele's product comparison
+(arXiv:2611.00129v1, \S1, p.~2, $(E_{n,m})$) for positive semidefinite
+complex matrices of every finite size by extracting a square from a cyclic
+Gram identity. The mean trace of the $1001$ words dominates
+$\tr((A^{5/2}B)^4)$, with equality exactly when $A$ and $B$ commute.
+The same criterion holds for the reversed product comparison and for
+both exponential bounds.
+\end{abstract}
+
+\section{The word mean and its remainder}
+For positive integers $n,m$, write $\mathcal W_{n,m}$ for the words in
+$n$ copies of $A$ and $m$ copies of $B$. Their mean trace is
+\[
+ \mathcal A_{n,m}(A,B)=\binom{n+m}{m}^{-1}
+ \sum_{w\in\mathcal W_{n,m}}\tr(w(A,B)).
+\]
+For Hermitian letters the sum is real by reversal. H\"agele
+\cite[p.~2]{hagele} calls the exponential lower bound in the refined
+BMV conjecture ``open as far as we know'' and studies the
+``stronger statement'' $(E_{n,m})$, with lower bound $\tr((A^{n/m}B)^m)$.
+At $(10,4)$ we obtain a positive remainder for every noncommuting pair.
+
+\begin{theorem}\label{thm:main}
+Let $A,B\in M_d(\mathbb C)$ be positive semidefinite, $d\ge1$. Put
+$V=(A^3BA^2B)^2$ and $D=A^2B^2A^3-A^2BABA^2$. Then
+\begin{equation}\label{eq:chain}
+ \mathcal A_{10,4}(A,B)\ \ge\ \tr V+\frac{2}{1001}\|D\|_{\hs}^2,
+ \qquad \tr V\ \ge\ \tr((A^{5/2}B)^4),
+\end{equation}
+where $\|X\|_{\hs}^2=\tr(X^*X)$ and powers use spectral calculus.
+Equality of the mean with either $\tr V$ or $\tr((A^{5/2}B)^4)$
+holds exactly when $AB=BA$.
+\end{theorem}
+
+Burgdorf \cite[Theorem~1.5]{burgdorf} expresses the four-copy word sum
+in squared letters as a sum of Hermitian squares modulo cyclic equivalence.
+Here we subtract a specified word before decomposing the difference.
+The earlier $(8,4)$ comparison \cite[Theorem~1]{eight} uses the integral
+exponent $2$. At $(10,4)$ we alternate runs of lengths three and two
+to reach the fractional exponent $5/2$.
+
+H\"agele's Theorem~2 covers dimension at most two. Pei
+\cite[Theorems~1 and~2]{pei} gives sharp commutator bounds for positive
+definite $A$ with at most two eigenvalues at all $n\ge1,m\ge2$ and,
+with four $B$'s and unrestricted positive spectrum, for $1\le n\le4$.
+Theorem~\ref{thm:main} allows arbitrary spectra including zero.
+
+\section{Extracting a square}
+Put $V=(A^3 B A^2 B)^2$ as a word. Use three word bases indexed by the
+weight $L\in\{I,A,B\}$, with $I$ interpreted as the empty word. For
+$L=I,A,B$, respectively, choose $(\ell,b)=(7,2),(6,2),(6,1)$. Let
+$Z_i^{(L)}$ range over the words of length $\ell$ with $b$ copies of $B$,
+in lexicographic order of the increasing $b$-tuples of their $B$-positions.
+Write $w^{\rm rev}$ for word reversal and $[w]$ for a formal basis element
+indexed by the cyclic rotation class of a word $w$. These classes do not
+identify a word with its reversal unless the two are rotations.
+
+The blocks $G^{(L)}$, $F^{(L)}$ and $d^{(L)}$ in \texttt{certificate.json}
+satisfy the rational identity
+\begin{equation}\label{eq:certificate}
+\begin{aligned}
+ 720\left(\sum_{w\in\mathcal W_{10,4}}[w]-1001[V]\right)
+ &= \sum_{L\in\{I,A,B\}}\sum_{i,j}G^{(L)}_{ij}
+       [(Z_i^{(L)})^{\rm rev}L Z_j^{(L)} L],\\
+ G^{(L)}&=F^{(L)}\operatorname{diag}(d^{(L)})(F^{(L)})^{\mathsf T},
+ \qquad d^{(L)}\ge0.
+\end{aligned}
+\end{equation}
+In the $I$ block let $v=e_{AABBAAA}-e_{AABABAA}$, with $e_w$ the
+coordinate vector indexed by $w$. The additional finite inequality is
+\begin{equation}\label{eq:res}
+ R=G^{(I)}-1440vv^{\mathsf T}\succeq0.
+\end{equation}
+The accompanying \texttt{verify.py} verifies \eqref{eq:certificate} by
+replacing every word by its least rotation, adding coefficients and
+multiplying the factors entry by entry over $\mathbb Q$. For instance,
+$V$ has seven rotations, so its coefficient is $720(7-1001)$.
+For \eqref{eq:res} the program starts with $S=R$ and processes the
+coordinates in order. At a positive pivot $s=S_{kk}$ it subtracts
+$S_{\cdot k}S_{k\cdot}/s$ from $S$. It skips a zero pivot only if the
+entire row vanishes. Fourteen positive steps and seven zero rows leave
+the zero matrix. Thus $R$ is the sum of the positive semidefinite
+matrices subtracted in these steps.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Trace is invariant under rotation and reversal represents adjunction.
+After taking traces in \eqref{eq:certificate}, a rank-one summand
+$cff^{\mathsf T}$ of a block, with $c\ge0$ and $f$ real, contributes
+\[
+ c\,\tr(U^*LUL)=c\,\|L^{1/2}UL^{1/2}\|_{\hs}^2,\qquad
+ U=\sum_i f_i Z_i^{(L)}(A,B).
+\]
+Keep $1440vv^{\mathsf T}$ from the $I$ block. Its contribution is
+$1440\|D\|_{\hs}^2$. All remaining terms are nonnegative by
+\eqref{eq:certificate} and \eqref{eq:res}. Dividing by $720\cdot1001$
+gives the first bound.
+
+For the second inequality, put $M=ABA^{3/2}$. By cyclicity,
+\[
+ \tr(M^4)=\tr((A^{5/2}B)^4),\qquad
+ \tr((M^*M)^2)=\tr((A^3BA^2B)^2).
+\]
+Cauchy--Schwarz for the Hilbert--Schmidt inner product gives
+$|\tr(M^4)|\le \lVert M^2\rVert_{\hs}^2$. Applying it to $M^*M$ and
+$MM^*$ gives
+\[
+ \lVert M^2\rVert_{\hs}^2
+ =\tr((M^*M)(MM^*))
+ \le \lVert M^*M\rVert_{\hs}\,\lVert MM^*\rVert_{\hs}
+ =\tr((M^*M)^2).
+\]
+The last equality follows by cyclicity. The product trace is
+$\tr((A^{5/4}BA^{5/4})^4)\ge0$.
+
+If the mean equals either benchmark, then $D=0$. In an eigenbasis
+of $A$ with eigenvalues $a_i\ge0$, cyclicity and $B=B^*$ give
+\begin{equation}\label{eq:diag}
+ \tr D=\sum_{i,j}(a_i^5-a_i^4a_j)|B_{ij}|^2
+ =\frac12\sum_{i,j}(a_i^4-a_j^4)(a_i-a_j)|B_{ij}|^2.
+\end{equation}
+Each summand is nonnegative and the scalar factor is positive whenever
+$a_i\ne a_j$, even if one eigenvalue is zero. Hence $B$ preserves
+each eigenspace of $A$. Conversely, commutation reduces all three
+traces to $\tr(A^{10}B^4)$ and gives $D=0$.
+\end{proof}
+
+\section{Reversing the counts and passing to exponentials}
+\begin{corollary}\label{cor:swap}
+Under the hypotheses of Theorem~\ref{thm:main},
+\[
+ \mathcal A_{4,10}(B,A)=\mathcal A_{10,4}(A,B)
+ \ge\tr((A^{5/2}B)^4)\ge\tr((B^{2/5}A)^{10}).
+\]
+For Hermitian $H,K$ of the same size,
+\[
+ \mathcal A_{4,10}(e^K,e^H)=\mathcal A_{10,4}(e^H,e^K)
+ \ge\tr(e^{10H+4K}).
+\]
+In each line the mean equals the last trace exactly for commuting inputs.
+\end{corollary}
+\begin{proof}
+Exchanging letters bijects the word sets. For $A=e^H$ and $B=e^K$,
+the Araki--Lieb--Thirring monotonicity used in
+\cite[p.~3, proof of Lemma~2]{hagele} makes
+\[
+ t\longmapsto \tr\big((e^{2tK}e^{10tH}e^{2tK})^{1/t}\big)
+\]
+nondecreasing for $t>0$. By cyclicity its values at $1/4$ and $1/10$
+are the two product traces in that order. Its limit at zero is
+$\tr(e^{10H+4K})$ by the Lie--Trotter formula. For singular inputs,
+apply the product comparison to $A+\varepsilon I,B+\varepsilon I$
+and use continuity as $\varepsilon\downarrow0$. Equality at the
+endpoints forces equality at the first product, hence commutation
+by Theorem~\ref{thm:main}. Commuting positive definite matrices have
+commuting logarithms by simultaneous diagonalization. The converses
+follow in the common eigenbasis.
+\end{proof}
+
+\paragraph{Scope.}
+This proves the lower side of \href{https://oqp.iqoqi.oeaw.ac.at/refinement-of-the-bessis-moussa-villani-conjecture}{Open Quantum Problem~40}
+at these two bidegrees. The general upper side fails already at $(5,5)$
+\cite[Corollary~2]{cha}. The three-letter and $(4,4)$ problems in
+\cite[\S7(ii)--(iii)]{hagele} have separate proofs, including
+\cite[Theorem~1]{three} at $(3,3)$ and \cite[Theorem~1]{cor} throughout
+that range.
+
+\paragraph{Verification.}
+\begingroup\raggedright
+In \href{\leanfile}{\texttt{TenFour.lean}} the bounds use real parts of
+traces. In the namespace \texttt{RefinedBMV},
+\texttt{WeightedGram67.\allowbreak balanced\_bound104} gives
+$\mathcal A_{10,4}\ge\tr V$.
+For Hermitian $X,B$, \texttt{balanced104\_of\_root} compares
+$\tr((X^{10}B)^4)$ with $\tr((X^{12}BX^8B)^2)$, giving the second bound
+in \eqref{eq:chain} at $X=A^{1/4}$.
+The declarations \texttt{product\_bound104} and
+\texttt{exponential\_bound104} give the $(10,4)$ product and exponential
+bounds. The remainder uses the finite calculation \eqref{eq:res}.
+The equality criteria and reversed comparisons are proved above.\par\endgroup
+
+\small
+\begin{thebibliography}{9}
+\raggedright
+\setlength{\itemsep}{1pt}
+\setlength{\parskip}{0pt}
+\bibitem{burgdorf} S. Burgdorf,
+\emph{Sums of Hermitian squares as an approach to the BMV conjecture},
+2009, \href{https://arxiv.org/abs/0802.1153v2}{arXiv:0802.1153v2}.
+\bibitem{hagele} D. H\"agele,
+\emph{On the lower bound of the refined Bessis--Moussa--Villani conjecture:
+proof of the cases $S_{6,3}$ and $S_{7,3}$ for $3\times3$ matrices},
+2026, \href{https://arxiv.org/abs/2611.00129v1}{arXiv:2611.00129v1}.
+\bibitem{eight} H. Ma and W. Zhang, \emph{The $(8,4)$ case of H\"agele's refined BMV lower bound},
+\href{https://doi.org/10.5281/zenodo.24657210}{Zenodo 24657210} (2026).
+\bibitem{pei} Y. R. Pei, \emph{Sharp commutator remainders for refined BMV word means},
+v3, \href{https://doi.org/10.5281/zenodo.25042327}{Zenodo 25042327} (2026).
+\bibitem{cha} H. Cha and J. Lee, \emph{One-parameter counterexamples to the refined Bessis--Moussa--Villani conjecture},
+\href{https://arxiv.org/abs/2603.19927v6}{arXiv:2603.19927v6} (2026).
+\bibitem{three} H. Ma and W. Zhang, \emph{H\"agele's $(3,3)$ refined BMV lower bound in all dimensions},
+\href{https://doi.org/10.5281/zenodo.24578015}{Zenodo 24578015} (2026).
+\bibitem{cor} T. Correia, \emph{The refined Bessis--Moussa--Villani lower bound for all three-letter bidegrees and bidegree $(4,4)$ in every dimension},
+\href{https://doi.org/10.5281/zenodo.25361586}{Zenodo 25361586} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}
+{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
